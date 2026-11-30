@@ -1,65 +1,113 @@
 <div align="center">
 
-<h1>Hi, I'm Eyad Harb 👋</h1>
+# Eyad Harb
 
-<a href="https://github.com/EyadH01">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=800&color=7EE8FA&center=true&vCenter=true&width=600&lines=Backend+%26+AI+Engineer;Backend+Engineer+%C2%B7+Python+%26+FastAPI;Building+AI+agents+that+review+code+and+test+it;NLP+for+Arabic+text;APIs+that+scale+with+Docker+%26+AWS" alt="Typing SVG" />
-</a>
+**I build production backends and AI agents that ship.**
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=2500&pause=900&color=22D3EE&center=true&vCenter=true&width=720&height=40&lines=Backend+Engineer+%C2%B7+Python+%26+FastAPI;AI+Agents+Builder;Arabic+NLP" alt="Backend Engineer · AI Agents Builder · Arabic NLP" />
 
 <p>
-  <a href="https://linkedin.com/in/eyad-harb"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
-  <a href="mailto:eyadharb224@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white"/></a>
-  <a href="https://eyadh01.github.io/"><img src="https://img.shields.io/badge/Portfolio-0f2027?style=for-the-badge&logo=githubpages&logoColor=7ee8fa"/></a>
-  <img src="https://komarev.com/ghpvc/?username=EyadH01&style=for-the-badge&color=203a43&label=Profile+views"/>
+  <a href="https://linkedin.com/in/eyad-harb"><img src="https://img.shields.io/badge/LinkedIn-0e7490?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+  <a href="mailto:eyadharb224@gmail.com"><img src="https://img.shields.io/badge/Email-0e7490?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
+  <a href="https://eyadh01.github.io/"><img src="https://img.shields.io/badge/Portfolio-0e7490?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio"/></a>
+  <img src="https://img.shields.io/badge/Open_to_opportunities-22c55e?style=for-the-badge" alt="Open to opportunities"/>
 </p>
 
 </div>
 
-## 👋 About me
+## About
 
-- 🔧 Backend Engineer at **FekraHub**, working on microservices for Umrah pilgrim registration
-- 🤖 Building **Eyado Agent**, an AI agent that reviews pull requests, writes tests and drafts emails
-- 🧠 Interested in NLP, especially Arabic text (fake review detection with AraBERT and CamelBERT)
-- ♿ Built **AbilityHire**, a job platform for people with disabilities (WCAG 2.1 AA)
-- 📍 Irbid, Jordan
+- Backend Engineer at **FekraHub**, building microservices for Umrah pilgrim registration
+- Building **Eyado Agent**, an AI agent that reviews pull requests, generates tests and drafts emails
+- Built **AbilityHire**, a bilingual (English/Arabic) job platform for people with disabilities
+- Work on Arabic text classification and information retrieval
+- Irbid, Jordan · <!-- TODO: Remote / Hybrid / On-site -->
 
-## 🛠️ Tech stack
+## What I bring
+
+<table>
+<tr>
+<td width="33%" valign="top">
+
+**Backend & APIs**
+- REST APIs and microservices with FastAPI, Django and Flask
+- PostgreSQL / MySQL schemas, Docker deployments, CI
+
+</td>
+<td width="33%" valign="top">
+
+**AI Agents & LLMs**
+- LLM agents with structured outputs, retries and cost limits
+- Webhook-driven automation with a human approval step
+
+</td>
+<td width="33%" valign="top">
+
+**Arabic NLP**
+- Arabic preprocessing: normalization, stopwords, stemming
+- Text classification and TF-IDF retrieval
+
+</td>
+</tr>
+</table>
+
+## Tech stack
+
+| | |
+|---|---|
+| **Languages** | <img src="https://skillicons.dev/icons?i=python,php,js,html,css" height="36"/> |
+| **Backend** | <img src="https://skillicons.dev/icons?i=fastapi,django,flask,laravel" height="36"/> |
+| **Data & AI** | <img src="https://skillicons.dev/icons?i=tensorflow,sklearn" height="36"/> Pandas · NumPy · Hugging Face |
+| **Databases** | <img src="https://skillicons.dev/icons?i=postgres,mysql,redis" height="36"/> SQL Server |
+| **DevOps & Cloud** | <img src="https://skillicons.dev/icons?i=docker,kubernetes,aws,githubactions,linux" height="36"/> |
+| **Tools** | <img src="https://skillicons.dev/icons?i=git,github" height="36"/> n8n |
+
+## Featured projects
+
+| Project | Problem → Solution | Stack | Status |
+|---|---|---|---|
+| **Eyado Agent** | Code review eats engineering time → an agent that reviews PRs, runs QA and drafts emails, with cost caps and human approval | FastAPI · Claude · Redis · Docker | In progress |
+| [**AbilityHire**](https://github.com/EyadH01/ABILITYHIRE) | Job seekers with disabilities lack accessible job boards → bilingual platform with job matching and an accessibility map | Flask · MySQL · JS | Complete |
+| [**Arabic Fake Reviews**](https://github.com/EyadH01/Arabic-Fake-Reviews-) | Fake reviews mislead shoppers → CNN classifier for Arabic reviews | Python · Keras · NLTK | Complete |
+| [**SHOW.TV**](https://github.com/EyadH01/SHOW.TV) | Show content scattered on YouTube → streaming site with profiles, likes and an admin panel | Laravel · MySQL | Complete |
+
+## GitHub stats
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=python,fastapi,django,flask,postgres,mysql,redis,docker,kubernetes,aws,git,github,githubactions,linux&perline=7&theme=dark" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=EyadH01&show_icons=true&count_private=true&theme=github_dark&hide_border=true"/>
+    <img height="165" src="https://github-readme-stats.vercel.app/api?username=EyadH01&show_icons=true&count_private=true&hide_border=true" alt="GitHub stats"/>
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=EyadH01&layout=compact&theme=github_dark&hide_border=true"/>
+    <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=EyadH01&layout=compact&hide_border=true" alt="Top languages"/>
+  </picture>
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white"/>
-  <img src="https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white"/>
-  <img src="https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Hugging%20Face-FFD21E?style=flat-square&logo=huggingface&logoColor=black"/>
-  <img src="https://img.shields.io/badge/n8n-EA4B71?style=flat-square&logo=n8n&logoColor=white"/>
-  <img src="https://img.shields.io/badge/SQL%20Server-CC2927?style=flat-square&logo=microsoftsqlserver&logoColor=white"/>
-</p>
-
-## 🚀 Featured projects
-
-| Project | What it does | Stack |
-|---|---|---|
-| 🤖 **Eyado Agent** | AI agent that reviews PRs, generates tests and drafts emails, with cost limits and human approval | FastAPI · Claude · Redis · Docker |
-| ♿ [**AbilityHire**](https://github.com/EyadH01/ABILITYHIRE) | Inclusive job platform that matches people with disabilities to employers | HTML · CSS · JS · WCAG 2.1 |
-| 🕵️ [**Arabic Fake Reviews**](https://github.com/EyadH01/Arabic-Fake-Reviews-) | Detects fake Arabic reviews with fine-tuned transformer models | Python · AraBERT · CamelBERT |
-| 🔎 [**Ranked Retrieval System**](https://github.com/EyadH01/Ranked---Retrieval-System-) | Search engine that ranks documents with TF-IDF and cosine similarity | Python · NLP |
-| 🧮 [**Boolean Retrieval System**](https://github.com/EyadH01/Boolean-Retrieval-System) | Search with AND / OR / NOT queries over an inverted index | Python |
-| 🎬 [**SHOW.TV**](https://github.com/EyadH01/SHOW.TV) | Web app for browsing shows | PHP · MySQL |
-
-## 📊 GitHub stats
-
-<p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=EyadH01&show_icons=true&count_private=true&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=7ee8fa&icon_color=7ee8fa"/>
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=EyadH01&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=7ee8fa"/>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=EyadH01&theme=github-dark-blue&hide_border=true"/>
+    <img src="https://streak-stats.demolab.com?user=EyadH01&hide_border=true" alt="Streak"/>
+  </picture>
 </p>
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=EyadH01&theme=tokyonight&hide_border=true&background=0d1117&ring=7ee8fa&fire=7ee8fa&currStreakLabel=7ee8fa"/>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/EyadH01/EyadH01/output/github-contribution-grid-snake-dark.svg"/>
+    <img src="https://raw.githubusercontent.com/EyadH01/EyadH01/output/github-contribution-grid-snake.svg" alt="Contribution snake"/>
+  </picture>
 </p>
 
-<p align="center">
-  <img src="https://raw.githubusercontent.com/EyadH01/EyadH01/output/github-contribution-grid-snake-dark.svg" width="100%"/>
-</p>
+## Currently
+
+- **Building:** QA and email modules for Eyado Agent
+- **Learning:** <!-- TODO: what you are learning now -->
+- **Open to:** Backend and AI engineering roles
+
+---
+
+<div align="center">
+
+**Let's talk** · [eyadharb224@gmail.com](mailto:eyadharb224@gmail.com) · [LinkedIn](https://linkedin.com/in/eyad-harb)
+
+</div>
