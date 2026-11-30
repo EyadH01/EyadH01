@@ -1,9 +1,9 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=200&section=header&text=Eyad%20Harb&fontSize=60&fontColor=7ee8fa&animation=fadeIn&fontAlignY=38&desc=Backend%20%26%20AI%20Engineer&descAlignY=58&descSize=20" width="100%"/>
+<h1>Hi, I'm Eyad Harb 👋</h1>
 
 <a href="https://github.com/EyadH01">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=800&color=7EE8FA&center=true&vCenter=true&width=600&lines=Backend+Engineer+%C2%B7+Python+%26+FastAPI;Building+AI+agents+that+review+code+and+test+it;NLP+for+Arabic+text;APIs+that+scale+with+Docker+%26+AWS" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=800&color=7EE8FA&center=true&vCenter=true&width=600&lines=Backend+%26+AI+Engineer;Backend+Engineer+%C2%B7+Python+%26+FastAPI;Building+AI+agents+that+review+code+and+test+it;NLP+for+Arabic+text;APIs+that+scale+with+Docker+%26+AWS" alt="Typing SVG" />
 </a>
 
 <p>
@@ -52,7 +52,7 @@
 ## 📊 GitHub stats
 
 <p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=EyadH01&show_icons=true&count_private=true&include_all_commits=true&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=7ee8fa&icon_color=7ee8fa"/>
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=EyadH01&show_icons=true&count_private=true&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=7ee8fa&icon_color=7ee8fa"/>
   <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=EyadH01&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=7ee8fa"/>
 </p>
 
@@ -63,5 +63,3 @@
 <p align="center">
   <img src="https://raw.githubusercontent.com/EyadH01/EyadH01/output/github-contribution-grid-snake-dark.svg" width="100%"/>
 </p>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2c5364,50:203a43,100:0f2027&height=100&section=footer" width="100%"/>
