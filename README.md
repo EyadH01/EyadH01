@@ -21,7 +21,7 @@
 - Building **Eyado Agent**, an AI agent that reviews pull requests, generates tests and drafts emails
 - Built **AbilityHire**, a bilingual (English/Arabic) job platform for people with disabilities
 - Work on Arabic text classification and information retrieval
-- Irbid, Jordan · <!-- TODO: Remote / Hybrid / On-site -->
+- Amman, Jordan
 
 ## What I bring
 
@@ -53,7 +53,7 @@
 
 ## Tech stack
 
-| | |
+| Category | Tools |
 |---|---|
 | **Languages** | <img src="https://skillicons.dev/icons?i=python,php,js,html,css" height="36"/> |
 | **Backend** | <img src="https://skillicons.dev/icons?i=fastapi,django,flask,laravel" height="36"/> |
