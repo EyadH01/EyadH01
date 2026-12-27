@@ -26,12 +26,12 @@ I build backends and AI agents that run in production. At **Fekra AI** I work on
   <a href="https://eyadh01.github.io/eyado/">
     <picture>
       <source media="(max-width: 640px)" srcset="assets/eyado-team-phone.svg">
-      <img src="assets/eyado-team.svg" width="100%" alt="Eyado in the middle and 21 agents around it, from Planner and Backend to QA, Security and Judge">
+      <img src="assets/eyado-team.svg" width="100%" alt="Eyado in the middle and 40 agents around it, from Planner and Backend to QA, Security and Judge">
     </picture>
   </a>
 </p>
 
-I say or paste what I want, and a team of 21 agents works on it through Claude Code. A judge that cannot edit files checks the result. Reading is free, changes ask first, and nothing is pushed or sent without my click. **[Try the live demo](https://eyadh01.github.io/eyado/)**: it runs in your browser, in Arabic and English.
+I say or paste what I want, and a team of 40 agents works on it through Claude Code. A judge that cannot edit files checks the result. Reading is free, changes ask first, and nothing is pushed or sent without my click. **[Try the live demo](https://eyadh01.github.io/eyado/)**: it runs in your browser, in Arabic and English.
 
 <p align="center">
   <a href="https://eyadh01.github.io/eyado/"><img src="https://eyadh01.github.io/images/eyado-home.webp" width="49%" alt="The home screen: a figure made of light, the ranked work list and the dock"></a>
@@ -52,7 +52,7 @@ I say or paste what I want, and a team of 21 agents works on it through Claude C
 ## Projects
 
 <p align="center">
-  <a href="https://eyadh01.github.io/eyado/"><img src="assets/project-eyado.svg" width="390" alt="Eyado: 21 agents, a judge that checks them, and a click from me before anything leaves"></a>
+  <a href="https://eyadh01.github.io/eyado/"><img src="assets/project-eyado.svg" width="390" alt="Eyado: 40 agents, a judge that checks them, and a click from me before anything leaves"></a>
   <a href="https://github.com/EyadH01/ABILITYHIRE"><img src="assets/project-abilityhire.svg" width="390" alt="AbilityHire: a job platform for people with disabilities, in Arabic and English"></a>
   <a href="https://github.com/EyadH01/Arabic-Fake-Reviews-"><img src="assets/project-reviews.svg" width="390" alt="Arabic Fake Reviews: tells fake reviews from real ones"></a>
   <a href="https://github.com/EyadH01/SHOW.TV"><img src="assets/project-showtv.svg" width="390" alt="SHOW.TV: a TV show site with profiles, follows, likes and an admin panel"></a>
